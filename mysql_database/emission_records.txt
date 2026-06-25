@@ -1,0 +1,1 @@
+emission_records is actually a MySQL table, not a file. For the real project, create it inside your MySQL database using:

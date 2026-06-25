@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Emission Graph</title>
+    
+</head>
+<body>
+
+    <h2>Carbon Emission Trend Graph</h2>
+
+    <img src="{{ url_for('static', filename='chart.png') }}?t={{ range(1,999999)|random }}">
+         alt="Emission Graph" 
+         style="width:600px;height:400px;">
+
+    <br><br>
+    <a href="/">Back to Home</a>
+
+</body>
+</html>
